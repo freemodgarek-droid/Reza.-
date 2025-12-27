@@ -1,0 +1,22 @@
+{
+  "licenses": [
+    {
+      "key": "ADMIN-XYZ-2025",
+      "status": "active",
+      "owner": "Rizky",
+      "expired": "2025-12-31"
+    },
+    {
+      "key": "USER-FREE-001",
+      "status": "active",
+      "owner": "Budi",
+      "expired": "2025-05-20"
+    },
+    {
+      "key": "VIP-9921-M",
+      "status": "expired",
+      "owner": "Andi",
+      "expired": "2024-01-01"
+    }
+  ]
+}
